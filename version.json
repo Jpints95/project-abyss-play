@@ -1,0 +1,187 @@
+{
+"code": 5,
+"version": "0.5",
+"shell": 1,
+"notes": [
+"Area names no longer cover your hero",
+"Your first in-app update"
+],
+"files": {
+"a/actors.json": {
+"h": "ec21e246a7517ece2dda1ed121600e8c761587ac722fce6a4dc635a9b16dd96b",
+"s": 35933
+},
+"a/alegreya-sans-latin-400-normal.woff2": {
+"h": "b2a5a35a2563a2f9bf9fb91939fc6ea6c115e9811cda5c4a37d02f623c7c4dbe",
+"s": 23708
+},
+"a/alegreya-sans-latin-700-normal.woff2": {
+"h": "5acd19a588614d23e52b741a21dd8555178ab4932c3195c6d8fb4b296f84acae",
+"s": 23976
+},
+"a/alegreya-sans-latin-800-normal.woff2": {
+"h": "93e1e6c3b5ee009ad7ea835a9f2a49a2503644ecca8a0f0c15e27487fb43a75d",
+"s": 23956
+},
+"a/col.png": {
+"h": "e24d73180993fc9c806b2e0b3d85003b653e1c279c96969df0de624b6bd12b37",
+"s": 110360
+},
+"a/data.json": {
+"h": "0943fac524a640a7bbaa6f8d4fb014adb4d775216536d12020ca2ede77e5ae77",
+"s": 21143
+},
+"a/doll.webp": {
+"h": "536bbd96ccb92236e18c7a0bc2531a9d4ab41da1f3e8bfed17786f6577c399c9",
+"s": 67214
+},
+"a/doll0.webp": {
+"h": "021aef443c618174d0d8724afbb1f63f7c4d5ff4398957f8dcb039d721cb0a4c",
+"s": 58788
+},
+"a/g_bellmaw.webp": {
+"h": "5fc80dca1a614a0464ea476c1ee22e7e39fa3b2f453b02fd7b0b0314add84ac6",
+"s": 147556
+},
+"a/g_bramblehorn.webp": {
+"h": "ee43661d37336a47ed96e7b5cf545fc08aa513fcea93502324e81b63838b1183",
+"s": 156454
+},
+"a/g_cinderjaw.webp": {
+"h": "1b338af6a8e00b988795b4d948a84e1c076d3e0bca33fe4d31e6eb8db6107171",
+"s": 61838
+},
+"a/g_galecrown.webp": {
+"h": "30860362309db4e25f001767d616bdf6e783269e8599d9bd0fd6f995e81c5cfa",
+"s": 101330
+},
+"a/g_morvane.webp": {
+"h": "8627d6e87ab9dee2840341ccda9b104d42ebeeb467b8e8a18ee3c1f91801e499",
+"s": 76940
+},
+"a/g_ossel.webp": {
+"h": "4a9d1894c13e82c279f07972410723a0192751fb884d5d28c2a0801fbbc688f1",
+"s": 121936
+},
+"a/g_veilwing.webp": {
+"h": "682ef0185b3aee4485a44781484d5b62e8972000327640c3ce41e5f89efbc110",
+"s": 152896
+},
+"a/ground.webp": {
+"h": "2ba001e630d33365eae4a3f3d937fc078e45b3ce53f932ab21334b8bad6504bd",
+"s": 411230
+},
+"a/h0m.webp": {
+"h": "ba1394ddda4d6bf3f2eceb6bcf1772a6082b2bcea858a4f646fe3009fbf8a17a",
+"s": 3364996
+},
+"a/icons.webp": {
+"h": "075c8e05c0ed4b355ce750cfe6e8d9d780c7ed000c8f08b67f289c975eb3d7a2",
+"s": 486106
+},
+"a/m0.webp": {
+"h": "82c1f09a5c2db0e4b44387babb660cc529fd86e1459fb796b3433d8577c1ba56",
+"s": 37740
+},
+"a/m1.webp": {
+"h": "9ca1b3a1c91840f19d83aee91a9a2d8e72b9bcba0dc97f1f23f3c857517e5c92",
+"s": 81786
+},
+"a/m2.webp": {
+"h": "7e3e153ac924143a2bdbea747c091a6d8e1d454169da39fd3520ae070387489a",
+"s": 113688
+},
+"a/m3.webp": {
+"h": "c008d34b12e4b5b632df940116cf073fd0c5b7b20853970028d09949573f302d",
+"s": 136870
+},
+"a/m4.webp": {
+"h": "727cb39efc873bfff2a4a37d239f294d075ccf1898caf6bb25561c8665339078",
+"s": 23454
+},
+"a/map.webp": {
+"h": "5a631d67b4e259d731f8da5db946fba9a46e5921c11b756bb460175bcd262017",
+"s": 363134
+},
+"a/marcellus-latin-400-normal.woff2": {
+"h": "8a539799d12e3a144273288055490f57e1eee84da7a9145f085bc522e80719c3",
+"s": 14552
+},
+"a/mini.webp": {
+"h": "fc2341d14a4b2bad6afd2249ed4f394fe69202d759c46f1bbd94bd84ea7f17ff",
+"s": 82722
+},
+"a/p_jorin.webp": {
+"h": "e3b37ba399653761214ad4b92bbfa164bd8cc18ae0a9cc09abb59a2d04f0fe13",
+"s": 124310
+},
+"a/p_liesel.webp": {
+"h": "81ffc5350b0142d5b8d3f5783939ac8901bdf881e096901e457b8537a2ccd019",
+"s": 151812
+},
+"a/s0m.webp": {
+"h": "c1965a95f3e75d342c66183155060dcfe11f9844eec1e4e61c6c9f62dcc6bfc6",
+"s": 2041012
+},
+"a/s1m.webp": {
+"h": "e0cb6e3f22ea9b31a1b22e107431c0c937e2a0f21f92d4864ca2522b0f7a0afb",
+"s": 338946
+},
+"a/title.webp": {
+"h": "2a1af4f3069cd84b3629643713c06fe1b70f9cc39c4dc09c262eaace3080f57e",
+"s": 552678
+},
+"a/w1.webp": {
+"h": "2f9a0beeb7eb3f68c07ab70befef0e48a64eaeb3b7db80e4cb98884069bc9f4c",
+"s": 5664
+},
+"a/world.json": {
+"h": "109e82a23aec55f118197423b118bcae36f702bdea5abcfb2cec9f066fe18219",
+"s": 316016
+},
+"feedback.js": {
+"h": "46f0dfa26c5279a0fd656815faf029bd2f1487dc1abe0ed54143db4b79463b0a",
+"s": 4642
+},
+"game.js": {
+"h": "eccd80991538ea00663b2b4cf3cd2bdf02ef182d27b56baefb19671f3b816d74",
+"s": 16625
+},
+"ground.js": {
+"h": "8db1ff2e09ae20de3f465f6a324266148bd6b83920a226689ff964a4b74ac814",
+"s": 2022
+},
+"index.html": {
+"h": "06dd4f92985359a0810be0a7efaeb41f6fc40a00b8c76e8921d5ad23abac55ae",
+"s": 2987
+},
+"main.js": {
+"h": "fff94798f154832511103e602dd74e2d6016dc934491d352aa677e6c0ad26323",
+"s": 13246
+},
+"patch.js": {
+"h": "7b1ed4b8b1403523df1bbd3461412cf4e7c0ccbab500e384cbbed20b3b159f17",
+"s": 2130
+},
+"quest.js": {
+"h": "17920625ccf5112d7865f020385b563bded4f779ed548e1ad98de3ebe80c04bf",
+"s": 14583
+},
+"render.js": {
+"h": "9e3a5299ffcc43199ef3244b9e8e2d4fddd93ef5ad706a86b18d6224b1ff3d4b",
+"s": 11356
+},
+"sound.js": {
+"h": "0b736efcfe7cc24863f960f6a9fe6bba71b4fdc23875acd975996ade18decc3d",
+"s": 3147
+},
+"style.css": {
+"h": "c542bda1cf7086b231f8823fb92c03a8933d0b2e7ab9c7b43015826ef507ca54",
+"s": 19045
+},
+"ui.js": {
+"h": "25c427467e42b124af78d1b4f6c75d881d39a859bedc4ac3a5e7d31a93c6d4a3",
+"s": 19602
+}
+}
+}
