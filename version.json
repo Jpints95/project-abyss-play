@@ -1,15 +1,20 @@
 {
-"code": 5,
-"version": "0.5",
+"code": 6,
+"version": "0.6",
 "shell": 1,
 "notes": [
-"Area names no longer cover your hero",
-"Your first in-app update"
+"Skills are here: learn 14 sword skills by raising your attributes, with 4 skill buttons",
+"Attack always goes for the nearest monster, and swords now need to be close to hit",
+"New map: zoomed in, with magnifier buttons, and fog over places you have not explored",
+"Zoom with two thumbs: apart to zoom in, together to zoom out",
+"The quest panel can be made small with the - button",
+"Feedback: the text box keeps its size, your notes scroll, and finished ones say Resolved",
+"Wendel can reset your points, free below level 20. Oda sells MP potions"
 ],
 "files": {
 "a/actors.json": {
-"h": "ec21e246a7517ece2dda1ed121600e8c761587ac722fce6a4dc635a9b16dd96b",
-"s": 35933
+"h": "032628dd7eb5dbfe74ab2e8b5b158911c6914882f7e315574ec6ccd28738e087",
+"s": 38893
 },
 "a/alegreya-sans-latin-400-normal.woff2": {
 "h": "b2a5a35a2563a2f9bf9fb91939fc6ea6c115e9811cda5c4a37d02f623c7c4dbe",
@@ -28,8 +33,8 @@
 "s": 110360
 },
 "a/data.json": {
-"h": "0943fac524a640a7bbaa6f8d4fb014adb4d775216536d12020ca2ede77e5ae77",
-"s": 21143
+"h": "322e78ca3abf20d935218af4719dba343d44c28c1759972811bd201ba7dfbbea",
+"s": 24396
 },
 "a/doll.webp": {
 "h": "536bbd96ccb92236e18c7a0bc2531a9d4ab41da1f3e8bfed17786f6577c399c9",
@@ -79,6 +84,10 @@
 "h": "075c8e05c0ed4b355ce750cfe6e8d9d780c7ed000c8f08b67f289c975eb3d7a2",
 "s": 486106
 },
+"a/k0.webp": {
+"h": "c3546a256ce2a847fd073a75b698d4743ad7de05b8deabfe35a5f19aea1ceeb6",
+"s": 506526
+},
 "a/m0.webp": {
 "h": "82c1f09a5c2db0e4b44387babb660cc529fd86e1459fb796b3433d8577c1ba56",
 "s": 37740
@@ -99,17 +108,13 @@
 "h": "727cb39efc873bfff2a4a37d239f294d075ccf1898caf6bb25561c8665339078",
 "s": 23454
 },
-"a/map.webp": {
-"h": "5a631d67b4e259d731f8da5db946fba9a46e5921c11b756bb460175bcd262017",
-"s": 363134
+"a/map2.webp": {
+"h": "5302253705fd5e0f0ae36ed06e2d97b5372afd4e231efaaa04dfc8d31e88ce9f",
+"s": 901610
 },
 "a/marcellus-latin-400-normal.woff2": {
 "h": "8a539799d12e3a144273288055490f57e1eee84da7a9145f085bc522e80719c3",
 "s": 14552
-},
-"a/mini.webp": {
-"h": "fc2341d14a4b2bad6afd2249ed4f394fe69202d759c46f1bbd94bd84ea7f17ff",
-"s": 82722
 },
 "a/p_jorin.webp": {
 "h": "e3b37ba399653761214ad4b92bbfa164bd8cc18ae0a9cc09abb59a2d04f0fe13",
@@ -140,48 +145,52 @@
 "s": 316016
 },
 "feedback.js": {
-"h": "46f0dfa26c5279a0fd656815faf029bd2f1487dc1abe0ed54143db4b79463b0a",
-"s": 4642
+"h": "281a409b056b5e03a9d8d1cf4f4f0b5aa4671897e5ebe0bdf2b335c595c28e53",
+"s": 5030
 },
 "game.js": {
-"h": "eccd80991538ea00663b2b4cf3cd2bdf02ef182d27b56baefb19671f3b816d74",
-"s": 16625
+"h": "b290c98bfd30eb0412b632aa97228269c1bb94f6eb4b17d737c7418c4f473c27",
+"s": 18551
 },
 "ground.js": {
 "h": "8db1ff2e09ae20de3f465f6a324266148bd6b83920a226689ff964a4b74ac814",
 "s": 2022
 },
 "index.html": {
-"h": "06dd4f92985359a0810be0a7efaeb41f6fc40a00b8c76e8921d5ad23abac55ae",
-"s": 2987
+"h": "82bb653280c2551a6c911ceb60dd108ad3c4e847767add2f4156f498342dd225",
+"s": 3039
 },
 "main.js": {
-"h": "fff94798f154832511103e602dd74e2d6016dc934491d352aa677e6c0ad26323",
-"s": 13246
+"h": "4ce2184cd6facec8b62768518a3d6e625e0f319ac4e86eed5aa80c699a214b17",
+"s": 14314
 },
 "patch.js": {
 "h": "7b1ed4b8b1403523df1bbd3461412cf4e7c0ccbab500e384cbbed20b3b159f17",
 "s": 2130
 },
 "quest.js": {
-"h": "17920625ccf5112d7865f020385b563bded4f779ed548e1ad98de3ebe80c04bf",
-"s": 14583
+"h": "f6a059baabba4f6ddd393465b2f72fa78fb2c45f96a1515a2d0a68c710e2ce03",
+"s": 16675
 },
 "render.js": {
-"h": "9e3a5299ffcc43199ef3244b9e8e2d4fddd93ef5ad706a86b18d6224b1ff3d4b",
-"s": 11356
+"h": "c2f1f3637cfbd6e79975cb73963077eb85392e5674e94aecda7f230fe3de4fb0",
+"s": 11469
+},
+"skills.js": {
+"h": "e3f9a0b8f0e483591eeba6bff62f22f1abdb0ec60ae0a12d2b2bfe6eafecc866",
+"s": 7665
 },
 "sound.js": {
 "h": "0b736efcfe7cc24863f960f6a9fe6bba71b4fdc23875acd975996ade18decc3d",
 "s": 3147
 },
 "style.css": {
-"h": "c542bda1cf7086b231f8823fb92c03a8933d0b2e7ab9c7b43015826ef507ca54",
-"s": 19045
+"h": "11e6e8a996af8bb68c60c4cc64cd69281a885445abb34902cc9a16a88120a838",
+"s": 23241
 },
 "ui.js": {
-"h": "25c427467e42b124af78d1b4f6c75d881d39a859bedc4ac3a5e7d31a93c6d4a3",
-"s": 19602
+"h": "9a536192a60f4700983b93dca47bf9c59f35961f8224ddff610c4d20beaed59c",
+"s": 28034
 }
 }
 }
