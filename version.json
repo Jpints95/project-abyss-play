@@ -1,15 +1,16 @@
 {
-"code": 8,
-"version": "0.8",
+"code": 9,
+"version": "0.9",
 "shell": 1,
 "notes": [
-"Ranks F1 to D10: earn contribution, then get promoted by Liesel for attribute and skill points",
-"Liesel now opens a Quest Board and a Rank Promotion panel",
-"Fight the six elites and the floor boss alone in their own arenas. Step out of the red marks",
-"Trees, stones and walls turn see-through when your hero is behind them",
-"Monsters from level 30 notice you from further away, and once they hit you they keep chasing",
-"Monster stones have their own picture on the ground",
-"Add pictures to your feedback (needs the new app file from the download page)"
+"Five new weapon families: clubs, maces, axes, bows and crossbows, plus lanterns and quivers for the off-hand",
+"136 named weapons, lanterns and quivers from Common to Void. Hold any two one-handed weapons together",
+"196 new skills, for 210 in total. Every weapon and every pair has its own 10, and its own skill buttons",
+"Six armor sets with their own set effects, and one more when all four pieces are Void",
+"88 new rings, for 100 in total. Relic and Void gear has unique passives",
+"Monsters can now drop gear, very rarely. Elites favour one weapon family. Bertram sells a first weapon of every kind for 120 copper",
+"Fixed: buying at Oda's shop did not work in 0.8",
+"For testing: try any item from Settings, Item library. Your hero still holds a sword in the pictures until the new ones are ready"
 ],
 "files": {
 "a/actors.json": {
@@ -93,8 +94,8 @@
 "s": 110360
 },
 "a/data.json": {
-"h": "9ffc94024225b336b5a7363720d5e72d9f10d52a080798d4378a017f81b2be59",
-"s": 32493
+"h": "a8f17d2bd112db2a04f134067898e02462d1b958e8a35526b6b8bb5f84e5cf50",
+"s": 166434
 },
 "a/doll.webp": {
 "h": "536bbd96ccb92236e18c7a0bc2531a9d4ab41da1f3e8bfed17786f6577c399c9",
@@ -103,6 +104,30 @@
 "a/doll0.webp": {
 "h": "021aef443c618174d0d8724afbb1f63f7c4d5ff4398957f8dcb039d721cb0a4c",
 "s": 58788
+},
+"a/doll_galefoot.webp": {
+"h": "96a0eba8a319183bc324f1325ce37767fca9b07f73479ae9dd63bb2541e2a1c5",
+"s": 48358
+},
+"a/doll_ironbloom.webp": {
+"h": "e862f2f40bdfe507ef2c41d10aa61e4b8355529dffc1e03015f3c069460ad2bc",
+"s": 59642
+},
+"a/doll_lamplighter.webp": {
+"h": "b741811a269025b313e1a7c789c9aad671e3c5423f5c9e5af485cc827787d05f",
+"s": 55362
+},
+"a/doll_meadowguard.webp": {
+"h": "c7d5719559e13b23d72d2c8d854f2e0c0f6a7a888caed3ec7cd4d60ba6125691",
+"s": 58488
+},
+"a/doll_nightglass.webp": {
+"h": "2c290018f11abb7597f5830f2f8f88d94d2927749aef4a10bbc65b2bbc737a11",
+"s": 37488
+},
+"a/doll_thornhide.webp": {
+"h": "fdd6ce516ea68c18dd8b6961f1dfcb0c4662ddff53d1097a607ffc16d8b4c41c",
+"s": 64410
 },
 "a/e_bellmaw.webp": {
 "h": "20185026c8889900a89c0a3da3cbf7a86f07fb389b7bb2a7441d43400878c462",
@@ -132,6 +157,10 @@
 "h": "2badfeb2dae0edc54134a7547dd9f6c6a6b50016227f51e525d5bc9443a00509",
 "s": 58542
 },
+"a/fx.json": {
+"h": "64edf1263c6c1d30cbb463332dc13d58e8cb8d00ee9451cf0c83241882a49c3d",
+"s": 42655
+},
 "a/ground.webp": {
 "h": "2ba001e630d33365eae4a3f3d937fc078e45b3ce53f932ab21334b8bad6504bd",
 "s": 411230
@@ -141,8 +170,8 @@
 "s": 3364996
 },
 "a/icons.webp": {
-"h": "075c8e05c0ed4b355ce750cfe6e8d9d780c7ed000c8f08b67f289c975eb3d7a2",
-"s": 486106
+"h": "0731f9181d4b2771fdf2f86e85e5c126258222a811e3c27fb45a3c3b372bfa13",
+"s": 2702310
 },
 "a/k0.webp": {
 "h": "c3546a256ce2a847fd073a75b698d4743ad7de05b8deabfe35a5f19aea1ceeb6",
@@ -176,6 +205,10 @@
 "h": "8a539799d12e3a144273288055490f57e1eee84da7a9145f085bc522e80719c3",
 "s": 14552
 },
+"a/p_bertram.webp": {
+"h": "02738caa891e6638ba8355d099f1022507048563af1cf6e990f5ff0a0b8dbe1c",
+"s": 129490
+},
 "a/p_jorin.webp": {
 "h": "e3b37ba399653761214ad4b92bbfa164bd8cc18ae0a9cc09abb59a2d04f0fe13",
 "s": 124310
@@ -208,57 +241,149 @@
 "h": "109e82a23aec55f118197423b118bcae36f702bdea5abcfb2cec9f066fe18219",
 "s": 316016
 },
+"a/y_axe.webp": {
+"h": "e9f72d4459ba0346ce14be2dfbc2cef927714617a92b0b401905743e36953b60",
+"s": 204856
+},
+"a/y_bow.webp": {
+"h": "983f5bd67a283c2a7103867a446766d3ae38b537f26d85235db8b4391ff0ac67",
+"s": 234152
+},
+"a/y_bowlantern.webp": {
+"h": "97bd326d6d64bd4ef5a48077ba703e49d7c2d0a93d037bf91de6e5c8c354f43e",
+"s": 223018
+},
+"a/y_bowquiver.webp": {
+"h": "01c062f94afcfb733c8b3047d27801ce7df6c606ca1e7bfca0a5a2baf05aabc4",
+"s": 253472
+},
+"a/y_club.webp": {
+"h": "9ff0b512604932e89570972e5858c8336b1e9fb478c8494a4404952bdd672379",
+"s": 265640
+},
+"a/y_clubaxe.webp": {
+"h": "59cd630daf0772a2fce93082305604afc32f4236669565b05482670c1aa757f9",
+"s": 192092
+},
+"a/y_clubmace.webp": {
+"h": "0a7b520b0c6c2d422fde0335f0a9b809ad102f245f78245b404c2c3ed4e409fb",
+"s": 203574
+},
+"a/y_crossbow.webp": {
+"h": "2a95dfc69b609989bf69f7fd9836ed0b0bcdf71d9bfc866b275984669cdb69e0",
+"s": 257530
+},
+"a/y_crossbowlantern.webp": {
+"h": "3f2a3d250b1444058cfb0c737cfe31750bd6cb0f996941db1a98a99734255794",
+"s": 261270
+},
+"a/y_dual.webp": {
+"h": "53943a7751f1d1bebd01b86112d937939df75fdeb8ada4fa538a895c3a85e318",
+"s": 56196
+},
+"a/y_dualaxe.webp": {
+"h": "ac78df274e7a774f670152791de6fbc45577e162cd6b095c1293c7ac49aeb690",
+"s": 227906
+},
+"a/y_dualclub.webp": {
+"h": "abe8b186a3315d222ccc7acccf3e4f1e8496fc579daeda7e4a5ed32e806f3392",
+"s": 207064
+},
+"a/y_dualmace.webp": {
+"h": "e5613dc91287581c6799b96968b5857cae97457ac5a6e6136381ff1962f99ba2",
+"s": 244510
+},
+"a/y_lantern.webp": {
+"h": "983aa44ba6d399c2f2f1ee3090e56d1fcadbdad8761e9054be17aff0c2fe3319",
+"s": 218866
+},
+"a/y_mace.webp": {
+"h": "6febdef07f5812a36bcf4e5a1c8f3898a4a4217e911408e811c1d54c7b59cb2f",
+"s": 245686
+},
+"a/y_maceaxe.webp": {
+"h": "567c4c79b7ebaf656193df50bb94194bfe6bc1c85d7e6f25c67c36e0294adfc9",
+"s": 218040
+},
+"a/y_quiver.webp": {
+"h": "f3d578a5c14ad14ccac7780fc47bcf638ccfebc6e8f969fe4f919b5cd1e0ede9",
+"s": 210928
+},
+"a/y_shared.webp": {
+"h": "769d0cf39fbfd56220f999074c7c27ffbaec376e3fe0ed5e0444b01df99c6602",
+"s": 188544
+},
+"a/y_sword.webp": {
+"h": "150f3bdf47b522f7476656ff35b73fc74b5a3dada0c9bac696e7a5180294c481",
+"s": 47808
+},
+"a/y_swordaxe.webp": {
+"h": "b2205e8a6568fa305933eba78a7e4f639aaabc52e98d6aa7f16ae83de188339d",
+"s": 243882
+},
+"a/y_swordclub.webp": {
+"h": "b6906fa1be0696a012d72a0218e234a1dc4ee771316984fc22b53f205ec41b62",
+"s": 245926
+},
+"a/y_swordmace.webp": {
+"h": "e34f6b3c5a07b4906ec00636f87da35674941350fb82dfd40e19859fee702302",
+"s": 218324
+},
 "boss.js": {
-"h": "91f95b580eb5ac3b814b3b1b28aeeaebcfdaadc109a00e72072e40981af584ed",
-"s": 8323
+"h": "0169f8b47d365667591397eb0708074ab947decf23a0191042652506a6a026ec",
+"s": 8461
 },
 "feedback.js": {
-"h": "33dc266e594ae1ee771c9701f9d811583f89f40d5c7c333a8951536b03028f74",
+"h": "8c2bb84b41e554b1d5a4de0ee1f9879afcdcc09dd7c8490e690bfb6daaaab8d6",
 "s": 9006
 },
 "game.js": {
-"h": "0fd1a2aca2556ebdf80af80b315d25afb7cdae178bacaa8e5ee602bcfc87b3a2",
-"s": 21619
+"h": "e7556ca4308944982d131752f87215289d912acf8469e75ae2ccff2f49b6eb17",
+"s": 27513
 },
 "ground.js": {
 "h": "8db1ff2e09ae20de3f465f6a324266148bd6b83920a226689ff964a4b74ac814",
 "s": 2022
 },
 "index.html": {
-"h": "3ffacf9898b49e6b441cb05373aef1f98899e5ff1a230efc707d4e6ba4eaccc7",
-"s": 3262
+"h": "c652b965f39beb96bf142d1bb20482650d95d7ef86cdb8580651c457d6315ca1",
+"s": 3292
+},
+"kit.js": {
+"h": "5fcc7a3c568ffc1427a5f53f0cf593d3b2862bdd405260aed39bb52d83715458",
+"s": 30630
 },
 "main.js": {
-"h": "5a1ec63597fb26eedf54e884be7625e20f0e00bb33c49985b828e1a869615c7d",
-"s": 15084
+"h": "37574476ffdf70f5b398ce9950d3572dfdfa9cfed719d1be50e7409ae431de41",
+"s": 15929
 },
 "patch.js": {
 "h": "7b1ed4b8b1403523df1bbd3461412cf4e7c0ccbab500e384cbbed20b3b159f17",
 "s": 2130
 },
 "quest.js": {
-"h": "cc642668c452829e0fac171215c2cb4937d3bf0285902f9e0d47f5db246ef8b6",
-"s": 18229
+"h": "fbb7900524986486200b7a8cf830cd2ec33c6a297a6ecbfd40de2953516745b7",
+"s": 18461
 },
 "render.js": {
-"h": "d9424b05c92c1ac6414328fc1ae1e788885888911509c788c215c0ae8e348f48",
-"s": 13350
+"h": "b0751c66c996afba86bff4aafed3dbe3521e650d06b5be30f41edd11bff40f9f",
+"s": 15206
 },
 "skills.js": {
-"h": "1d1891a73ef879a93fba9ddffc8f9dff3391610bc58c271a96711a2a46908640",
-"s": 8610
+"h": "14d1b43c1b835bf8d35689f46a98b4b91f24db70067b685261ed558b378653a1",
+"s": 8799
 },
 "sound.js": {
 "h": "0b736efcfe7cc24863f960f6a9fe6bba71b4fdc23875acd975996ade18decc3d",
 "s": 3147
 },
 "style.css": {
-"h": "665a7e1b1c9dd7a5fb3e7d244596dda50f107ddc5858d78a5b2f9e71442e7444",
-"s": 38364
+"h": "c1b99d3e2bd4cb81be3a744f0b94033fb30aaa1f0d739e6c6b1959e5cb4b39bf",
+"s": 39725
 },
 "ui.js": {
-"h": "8768c2b07202b2b582b956811b916083808fc7287ce3fc42987cbc40f9e9512a",
-"s": 46598
+"h": "b555ef1c0f47e641e0da20579a78a88e1fcc322457c9bccc627e1681cd13522c",
+"s": 52705
 }
 }
 }
