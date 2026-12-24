@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Project Abyss playtest</title>
+<meta name="claude:search" content="Playable build of Project Abyss, an anime online RPG seen from a 3/4 top-down angle. Create a hero, learn the basics from the Guild receptionist, fight monsters with two swords, wear gear, level up and follow the main quest across the Surface continent. Works on a phone held sideways with thumb controls, and on a computer with keyboard and mouse.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+
+<link rel="stylesheet" href="style.css?11e6e8a9"><style>@font-face{font-family:'Marcellus';font-weight:400;font-display:swap;src:url(a/marcellus-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Alegreya Sans';font-weight:400;font-display:swap;src:url(a/alegreya-sans-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Alegreya Sans';font-weight:700;font-display:swap;src:url(a/alegreya-sans-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'Alegreya Sans';font-weight:800;font-display:swap;src:url(a/alegreya-sans-latin-800-normal.woff2) format('woff2')}</style></head><body><div id="root">
+<canvas id="gl"></canvas><canvas id="lb" aria-label="The game world"></canvas>
+<div id="hud" hidden>
+<div id="me"><div id="lvl">1</div><div><b id="nm"></b><div class="bar hp"><i id="hp"></i><span id="hpt"></span></div><div class="bar mp"><i id="mp"></i><span id="mpt"></span></div></div></div>
+<div id="track"></div>
+<div id="mini"><canvas id="mm" width="400" height="300" aria-label="Small map, click to open the map"></canvas><div id="where"></div></div>
+<div id="tgt" hidden><b></b><div class="bar en"><i></i><span></span></div></div>
+<nav id="nav"></nav><div id="pot"></div><div id="sk"></div><div id="xp"><i></i><span></span></div>
+<div id="stick" hidden aria-hidden="true"><i></i></div><div id="act" hidden></div><button id="talkb" hidden></button><div id="fps"></div>
+</div>
+<div id="toasts" aria-live="polite"></div><div id="big" aria-live="polite"></div><div id="win"></div><div id="tip" hidden></div>
+<div id="dlg" hidden><img id="face" alt=""><div id="show"></div><div id="box"><b id="who"></b><p id="say"></p><div id="opts"></div><span id="nx">Next</span></div><button id="skip">Skip</button></div>
+<div id="dead" hidden><h2>You fell</h2><p>You will wake up at the town gate. You lose nothing.</p><button id="wake">Wake up</button></div>
+<div id="title"><div><h1>Project Abyss</h1><p id="ld">Unrolling the map</p><div id="lb2"><i></i></div><div id="tb" hidden><button id="cont" hidden>Continue</button><button id="new">New hero</button></div></div></div></div>
+<script src="ground.js?8db1ff2e"></script><script src="render.js?304fe402"></script><script src="sound.js?0b736efc"></script><script src="game.js?b290c98b"></script><script src="skills.js?e3f9a0b8"></script><script src="feedback.js?281a409b"></script><script src="ui.js?0333d978"></script><script src="patch.js?7b1ed4b8"></script><script src="quest.js?01cba5c2"></script><script src="main.js?4ce2184c"></script></body></html>
