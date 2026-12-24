@@ -1,15 +1,15 @@
 {
-"code": 6,
-"version": "0.6",
+"code": 7,
+"version": "0.7",
 "shell": 1,
 "notes": [
-"Skills are here: learn 14 sword skills by raising your attributes, with 4 skill buttons",
-"Attack always goes for the nearest monster, and swords now need to be close to hit",
-"New map: zoomed in, with magnifier buttons, and fog over places you have not explored",
-"Zoom with two thumbs: apart to zoom in, together to zoom out",
-"The quest panel can be made small with the - button",
-"Feedback: the text box keeps its size, your notes scroll, and finished ones say Resolved",
-"Wendel can reset your points, free below level 20. Oda sells MP potions"
+"8 skill buttons around Attack. Dodge and Next target are gone",
+"Passive and Buffs buttons under your Mana bar show what is working and the time left",
+"Auto potions and auto buff in Settings. Potions now sit under the map",
+"Oda has a real shop: potions and food. Food now gives a 30 minute buff",
+"Skills show Learned and Not learned, what kind they are, and a flash when they level up",
+"New wooden buttons, coin pictures and a Sort button in the bag",
+"The quest panel is slimmer and no longer covers your hero panel"
 ],
 "files": {
 "a/actors.json": {
@@ -33,8 +33,8 @@
 "s": 110360
 },
 "a/data.json": {
-"h": "322e78ca3abf20d935218af4719dba343d44c28c1759972811bd201ba7dfbbea",
-"s": 24396
+"h": "e1deb0997fffd08cbc0d5cf8c0fc84f325494fabb72e48b9abd1af8dca5124d6",
+"s": 25025
 },
 "a/doll.webp": {
 "h": "536bbd96ccb92236e18c7a0bc2531a9d4ab41da1f3e8bfed17786f6577c399c9",
@@ -124,6 +124,10 @@
 "h": "81ffc5350b0142d5b8d3f5783939ac8901bdf881e096901e457b8537a2ccd019",
 "s": 151812
 },
+"a/p_oda.webp": {
+"h": "3d833f597feba44ea46c1bd8cf8c681e8dd9ab2228eff45e3825e5b987e339c1",
+"s": 98840
+},
 "a/s0m.webp": {
 "h": "c1965a95f3e75d342c66183155060dcfe11f9844eec1e4e61c6c9f62dcc6bfc6",
 "s": 2041012
@@ -145,52 +149,52 @@
 "s": 316016
 },
 "feedback.js": {
-"h": "281a409b056b5e03a9d8d1cf4f4f0b5aa4671897e5ebe0bdf2b335c595c28e53",
-"s": 5030
+"h": "29ca33ce28ef456454ecb1c2e8ae10b52f0bcfd8ad22104358369f6b088724a7",
+"s": 5220
 },
 "game.js": {
-"h": "b290c98bfd30eb0412b632aa97228269c1bb94f6eb4b17d737c7418c4f473c27",
-"s": 18551
+"h": "dbc4056aefbf938f340cec683014d9921fc0bffd3d9ad964314c312cdc69c49d",
+"s": 20169
 },
 "ground.js": {
 "h": "8db1ff2e09ae20de3f465f6a324266148bd6b83920a226689ff964a4b74ac814",
 "s": 2022
 },
 "index.html": {
-"h": "82bb653280c2551a6c911ceb60dd108ad3c4e847767add2f4156f498342dd225",
-"s": 3039
+"h": "fba1a1ef97757ef438d153cf506b5180ac36b564ec8c465cd3176e0d92e777af",
+"s": 3185
 },
 "main.js": {
-"h": "4ce2184cd6facec8b62768518a3d6e625e0f319ac4e86eed5aa80c699a214b17",
-"s": 14314
+"h": "3799987a9b4f79d8e3954c4bf11b0f9861829e782684174662e8eeaab046983e",
+"s": 14181
 },
 "patch.js": {
 "h": "7b1ed4b8b1403523df1bbd3461412cf4e7c0ccbab500e384cbbed20b3b159f17",
 "s": 2130
 },
 "quest.js": {
-"h": "f6a059baabba4f6ddd393465b2f72fa78fb2c45f96a1515a2d0a68c710e2ce03",
-"s": 16675
+"h": "5d99fe26e3acabc094cb8aae9a9e7048575cee97f6e2e3a3fe7f2c0b54c5a7ca",
+"s": 15746
 },
 "render.js": {
-"h": "c2f1f3637cfbd6e79975cb73963077eb85392e5674e94aecda7f230fe3de4fb0",
-"s": 11469
+"h": "3016d99d0a82d542daf16484a035623c85ee0341f9c4a2806abb77715a30d2f5",
+"s": 11538
 },
 "skills.js": {
-"h": "e3f9a0b8f0e483591eeba6bff62f22f1abdb0ec60ae0a12d2b2bfe6eafecc866",
-"s": 7665
+"h": "1d1891a73ef879a93fba9ddffc8f9dff3391610bc58c271a96711a2a46908640",
+"s": 8610
 },
 "sound.js": {
 "h": "0b736efcfe7cc24863f960f6a9fe6bba71b4fdc23875acd975996ade18decc3d",
 "s": 3147
 },
 "style.css": {
-"h": "11e6e8a996af8bb68c60c4cc64cd69281a885445abb34902cc9a16a88120a838",
-"s": 23241
+"h": "4c06ff591a9ca9e9cb5542db8ac9fff2d6e945423fe9423cc3fb42fd8cb5e3f4",
+"s": 33812
 },
 "ui.js": {
-"h": "9a536192a60f4700983b93dca47bf9c59f35961f8224ddff610c4d20beaed59c",
-"s": 28034
+"h": "f98d7ec5d1dbce496980bbe92df862b96468a2a05e52f29d571a000a75e7b448",
+"s": 37276
 }
 }
 }

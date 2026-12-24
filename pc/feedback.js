@@ -1,7 +1,7 @@
 // Feedback: saved on this device first, then sent to the shared list when the page has one
-window.VER='0.6';
+window.VER='0.7';
 // notes that a version has dealt with
-const FB_DONE={'my0j7og8i417':'0.6','my0jf27ticus':'0.6','my10ctijz8wk':'0.6'};
+const FB_DONE={'my0j7og8i417':'0.6','my0jf27ticus':'0.6','my10ctijz8wk':'0.6',my123w89ksi7:'0.7',my125m9uoegr:'0.7',my127i12vu9h:'0.7',my129fb16lkv:'0.7',my12bd5qx7xy:'0.7',my12elyjthhk:'0.7',my12h31v78z2:'0.7',my12i8aeyoki:'0.7',my12nanejrb4:'0.7',my12q3g63bqt:'0.7'};
 self.FB=(()=>{const F={},K='abyss-feedback',$=i=>document.getElementById(i);let list=[],last=[],db=null,state='wait',type='Bug',draft='',busy=false;
 const TYPES=['Bug','Idea','Too hard','Too easy','Looks','Controls','Sound'],APP=()=>window.AbyssApp;
 try{list=JSON.parse(localStorage.getItem(K))||[]}catch(e){}
