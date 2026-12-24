@@ -1,15 +1,15 @@
 {
-"code": 7,
-"version": "0.7",
+"code": 8,
+"version": "0.8",
 "shell": 1,
 "notes": [
-"8 skill buttons around Attack. Dodge and Next target are gone",
-"Passive and Buffs buttons under your Mana bar show what is working and the time left",
-"Auto potions and auto buff in Settings. Potions now sit under the map",
-"Oda has a real shop: potions and food. Food now gives a 30 minute buff",
-"Skills show Learned and Not learned, what kind they are, and a flash when they level up",
-"New wooden buttons, coin pictures and a Sort button in the bag",
-"The quest panel is slimmer and no longer covers your hero panel"
+"Ranks F1 to D10: earn contribution, then get promoted by Liesel for attribute and skill points",
+"Liesel now opens a Quest Board and a Rank Promotion panel",
+"Fight the six elites and the floor boss alone in their own arenas. Step out of the red marks",
+"Trees, stones and walls turn see-through when your hero is behind them",
+"Monsters from level 30 notice you from further away, and once they hit you they keep chasing",
+"Monster stones have their own picture on the ground",
+"Add pictures to your feedback (needs the new app file from the download page)"
 ],
 "files": {
 "a/actors.json": {
@@ -28,13 +28,73 @@
 "h": "93e1e6c3b5ee009ad7ea835a9f2a49a2503644ecca8a0f0c15e27487fb43a75d",
 "s": 23956
 },
+"a/ar_bellmaw.webp": {
+"h": "68f8f9f901cde8c8ac13d85c0a18288b4f5c83eab407bc04cb0ed95eb86713ae",
+"s": 211700
+},
+"a/ar_bramblehorn.webp": {
+"h": "2004ebc5ec0f8648bfcab9b9761d43838a786158bf6420a8c04b9d9a4dc8a65c",
+"s": 246048
+},
+"a/ar_cinderjaw.webp": {
+"h": "2f9c14bef720e4f11e4f5331d55ffd4311d8ec9340a2da0a0ae6897605e7a742",
+"s": 64578
+},
+"a/ar_galecrown.webp": {
+"h": "a8f742384c3b0cd7617fc99fbcd9fabf8efe6a6aafdec7b103f3924e04ddcc2d",
+"s": 132234
+},
+"a/ar_morvane.webp": {
+"h": "0dc6e691afeb5652da842e8ce040878524a512e55d53fc4697f85b811e36282c",
+"s": 87904
+},
+"a/ar_ossel.webp": {
+"h": "82d5137867a4975dcf1a703b346b626fad98c950b4d52dcb73036d044404cb42",
+"s": 162746
+},
+"a/ar_veilwing.webp": {
+"h": "a56b96bae0cea759e2c1a16d7746b0ab186c63c1b3b9ac7bee798c65e8a65fc7",
+"s": 228918
+},
+"a/bo_bellmaw.webp": {
+"h": "3fc8c4276e3013cd93a702219343a4d38f078e3ed7d4d4dc45e9bf7085581e04",
+"s": 395476
+},
+"a/bo_bramblehorn.webp": {
+"h": "bec5d64732d1de80077cb22c32d0844fb810f03903c402ffa515032048249dca",
+"s": 454618
+},
+"a/bo_cinderjaw.webp": {
+"h": "110ab31dede5dafc74ae2beb62ba99db668cf203b123ba12883903b4e2ee8921",
+"s": 413144
+},
+"a/bo_galecrown.webp": {
+"h": "92059e31ea69b3e3e9e4985e117c4882860e2082f42f5da7fdd06f0f8c6a290b",
+"s": 511878
+},
+"a/bo_morvane.webp": {
+"h": "a00ef999503afbf53be2e71597163d28436a99162031dce232d89a9639ae04fe",
+"s": 734526
+},
+"a/bo_ossel.webp": {
+"h": "c8287e082477a236cc8592c807974d5109d6493d3cb902fa5c8781c904e0d6f0",
+"s": 509344
+},
+"a/bo_veilwing.webp": {
+"h": "e45c6e5580389c95753741de958b755fb159e6ca46ab50b3f7848a5d45e1bcb8",
+"s": 565612
+},
+"a/boss.json": {
+"h": "95a05f50b4b2295cbb14ea8ced89ed4d612770fdb4243872c91baebd86c68019",
+"s": 15692
+},
 "a/col.png": {
 "h": "e24d73180993fc9c806b2e0b3d85003b653e1c279c96969df0de624b6bd12b37",
 "s": 110360
 },
 "a/data.json": {
-"h": "e1deb0997fffd08cbc0d5cf8c0fc84f325494fabb72e48b9abd1af8dca5124d6",
-"s": 25025
+"h": "9ffc94024225b336b5a7363720d5e72d9f10d52a080798d4378a017f81b2be59",
+"s": 32493
 },
 "a/doll.webp": {
 "h": "536bbd96ccb92236e18c7a0bc2531a9d4ab41da1f3e8bfed17786f6577c399c9",
@@ -44,33 +104,33 @@
 "h": "021aef443c618174d0d8724afbb1f63f7c4d5ff4398957f8dcb039d721cb0a4c",
 "s": 58788
 },
-"a/g_bellmaw.webp": {
-"h": "5fc80dca1a614a0464ea476c1ee22e7e39fa3b2f453b02fd7b0b0314add84ac6",
-"s": 147556
+"a/e_bellmaw.webp": {
+"h": "20185026c8889900a89c0a3da3cbf7a86f07fb389b7bb2a7441d43400878c462",
+"s": 50220
 },
-"a/g_bramblehorn.webp": {
-"h": "ee43661d37336a47ed96e7b5cf545fc08aa513fcea93502324e81b63838b1183",
-"s": 156454
+"a/e_bramblehorn.webp": {
+"h": "8381bf30287ca63b50cb0ccc4d37bf2f4e731b691f731957fe9537d53ec1bf44",
+"s": 42328
 },
-"a/g_cinderjaw.webp": {
-"h": "1b338af6a8e00b988795b4d948a84e1c076d3e0bca33fe4d31e6eb8db6107171",
-"s": 61838
+"a/e_cinderjaw.webp": {
+"h": "2d84376ab0cea52442d835b32b9958b99d0e7a0c45156713d16431add40f3c0a",
+"s": 42626
 },
-"a/g_galecrown.webp": {
-"h": "30860362309db4e25f001767d616bdf6e783269e8599d9bd0fd6f995e81c5cfa",
-"s": 101330
+"a/e_galecrown.webp": {
+"h": "93eac4b65ee8ab60947f00afbaa8a435607f10fea816fe618199d34114e44094",
+"s": 49062
 },
-"a/g_morvane.webp": {
-"h": "8627d6e87ab9dee2840341ccda9b104d42ebeeb467b8e8a18ee3c1f91801e499",
-"s": 76940
+"a/e_morvane.webp": {
+"h": "158911f6921c766f1be66e33d9ecc118f21235d4bc88c9be4490e640811a6eb2",
+"s": 39860
 },
-"a/g_ossel.webp": {
-"h": "4a9d1894c13e82c279f07972410723a0192751fb884d5d28c2a0801fbbc688f1",
-"s": 121936
+"a/e_ossel.webp": {
+"h": "9f3af150621e984704024621e2e8c1f08a3d89abed3437c7ba896fd1aa1f1ab7",
+"s": 50008
 },
-"a/g_veilwing.webp": {
-"h": "682ef0185b3aee4485a44781484d5b62e8972000327640c3ce41e5f89efbc110",
-"s": 152896
+"a/e_veilwing.webp": {
+"h": "2badfeb2dae0edc54134a7547dd9f6c6a6b50016227f51e525d5bc9443a00509",
+"s": 58542
 },
 "a/ground.webp": {
 "h": "2ba001e630d33365eae4a3f3d937fc078e45b3ce53f932ab21334b8bad6504bd",
@@ -148,37 +208,41 @@
 "h": "109e82a23aec55f118197423b118bcae36f702bdea5abcfb2cec9f066fe18219",
 "s": 316016
 },
+"boss.js": {
+"h": "91f95b580eb5ac3b814b3b1b28aeeaebcfdaadc109a00e72072e40981af584ed",
+"s": 8323
+},
 "feedback.js": {
-"h": "29ca33ce28ef456454ecb1c2e8ae10b52f0bcfd8ad22104358369f6b088724a7",
-"s": 5220
+"h": "33dc266e594ae1ee771c9701f9d811583f89f40d5c7c333a8951536b03028f74",
+"s": 9006
 },
 "game.js": {
-"h": "dbc4056aefbf938f340cec683014d9921fc0bffd3d9ad964314c312cdc69c49d",
-"s": 20169
+"h": "0fd1a2aca2556ebdf80af80b315d25afb7cdae178bacaa8e5ee602bcfc87b3a2",
+"s": 21619
 },
 "ground.js": {
 "h": "8db1ff2e09ae20de3f465f6a324266148bd6b83920a226689ff964a4b74ac814",
 "s": 2022
 },
 "index.html": {
-"h": "fba1a1ef97757ef438d153cf506b5180ac36b564ec8c465cd3176e0d92e777af",
-"s": 3185
+"h": "3ffacf9898b49e6b441cb05373aef1f98899e5ff1a230efc707d4e6ba4eaccc7",
+"s": 3262
 },
 "main.js": {
-"h": "3799987a9b4f79d8e3954c4bf11b0f9861829e782684174662e8eeaab046983e",
-"s": 14181
+"h": "5a1ec63597fb26eedf54e884be7625e20f0e00bb33c49985b828e1a869615c7d",
+"s": 15084
 },
 "patch.js": {
 "h": "7b1ed4b8b1403523df1bbd3461412cf4e7c0ccbab500e384cbbed20b3b159f17",
 "s": 2130
 },
 "quest.js": {
-"h": "5d99fe26e3acabc094cb8aae9a9e7048575cee97f6e2e3a3fe7f2c0b54c5a7ca",
-"s": 15746
+"h": "cc642668c452829e0fac171215c2cb4937d3bf0285902f9e0d47f5db246ef8b6",
+"s": 18229
 },
 "render.js": {
-"h": "3016d99d0a82d542daf16484a035623c85ee0341f9c4a2806abb77715a30d2f5",
-"s": 11538
+"h": "d9424b05c92c1ac6414328fc1ae1e788885888911509c788c215c0ae8e348f48",
+"s": 13350
 },
 "skills.js": {
 "h": "1d1891a73ef879a93fba9ddffc8f9dff3391610bc58c271a96711a2a46908640",
@@ -189,12 +253,12 @@
 "s": 3147
 },
 "style.css": {
-"h": "4c06ff591a9ca9e9cb5542db8ac9fff2d6e945423fe9423cc3fb42fd8cb5e3f4",
-"s": 33812
+"h": "665a7e1b1c9dd7a5fb3e7d244596dda50f107ddc5858d78a5b2f9e71442e7444",
+"s": 38364
 },
 "ui.js": {
-"h": "f98d7ec5d1dbce496980bbe92df862b96468a2a05e52f29d571a000a75e7b448",
-"s": 37276
+"h": "8768c2b07202b2b582b956811b916083808fc7287ce3fc42987cbc40f9e9512a",
+"s": 46598
 }
 }
 }
